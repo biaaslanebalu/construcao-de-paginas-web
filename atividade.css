@@ -1,0 +1,44 @@
+.body {
+    background-color: #ffb3ba;
+}
+
+.logo-image {
+    width: 250px ;
+    height: 250px;
+}
+
+.logo-container {
+    text-align: center;
+}
+
+.navegacao-link {
+
+}
+.nav-container {
+    text-align: center;
+}
+.video-apresentaçao {
+    display: block;
+    margin: 0 auto;
+}
+.imagem-destaque {
+    width: 50vw;
+    display: block;
+    margin: 0 auto;
+}
+#Destaque {
+    text-align: center;
+}
+.paragrafo-destaque {
+    max-width: 500px;
+    text-align: justify;
+    margin: 0 auto;
+}
+#Cadastre {
+   text-align: center;
+}
+.footer {
+    color: white;
+    background-color: black;
+    padding: 24px 16px;
+}
